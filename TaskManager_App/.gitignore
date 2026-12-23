@@ -1,13 +1,73 @@
+# Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+
+# Виртуальные окружения
 .venv/
 venv/
+env/
+ENV/
+
+# База данных и пользовательские данные (создаются при запуске)
 tasks.db
 tasks.db-wal
 tasks.db-shm
 storage/
 backups/
+
+# Логи и lock-файлы
 error.log
+*.log
 app.lock
+
+# PyInstaller (артефакты сборки)
+build/
+dist/
+*.spec.bak
+# ВАЖНО: TaskManager.spec НЕ игнорируем — он часть проекта
+
+# Pytest
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# Линтеры и анализаторы
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# IDE
 .vs/
+.vscode/
+.idea/
 *.user
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Временные файлы
+*.tmp
+*.bak
+*.swp
+*~
+
+# Секреты (на будущее)
+.env
+.env.local
+*.pem
+*.key

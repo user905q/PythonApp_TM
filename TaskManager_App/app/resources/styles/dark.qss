@@ -1,0 +1,327 @@
+/* --- Основной фон --- */
+QMainWindow, QDialog { background-color: #121212; }
+QWidget { color: #E0E0E0; }
+
+/* --- Вкладки --- */
+QTabWidget::tab-bar { alignment: center; } 
+QTabWidget::pane { border: 1px solid #333333; background: #1E1E1E; }
+QTabBar::tab { background: #2C2C2C; color: #A0A0A0; padding: 8px 16px; border: 1px solid #333333; border-bottom: none; border-top-left-radius: 4px; border-top-right-radius: 4px; }
+QTabBar::tab:selected { background: #1E1E1E; color: #FFFFFF; font-weight: bold; border-bottom: 2px solid #F97316; }
+
+/* --- Тулбар и Меню --- */
+QToolBar { background: #1E1E1E; border-bottom: 1px solid #333333; }
+QToolBar QToolButton { color: #E0E0E0; padding: 4px; }
+QToolBar QToolButton:hover { background: #333333; border-radius: 4px; }
+QMenuBar { background: #121212; color: #E0E0E0; }
+QMenuBar::item:selected { background: #333333; }
+
+QMenu { 
+    background-color: #181818;
+    border: 1px solid #333333; 
+    border-radius: 4px; 
+    padding: 4px;
+}
+QMenu::item { 
+    padding: 8px 24px; 
+    color: #F97316; 
+    background-color: transparent;
+}
+QMenu::item:selected { 
+    background-color: #2C2C2C;
+    color: #FB923C;
+}
+QMenu::item:disabled { 
+    color: #555555; 
+}
+
+/* --- Карточки --- */
+TaskCard { background-color: #1E1E1E; border: 1px solid #333333; border-radius: 6px; }
+TaskCard:hover { border: 1px solid #F97316; }
+
+SectionCard { background-color: #1E1E1E; border-left: 1px solid #333333; border-right: 1px solid #333333; border-bottom: 1px solid #333333; border-radius: 6px; }
+
+/* --- Текст --- */
+QLabel[class="task_subtext"] { color: #A0A0A0; font-size: 11px; border: none; }
+QLabel[class="task_deadline"] { color: #F87171; font-size: 11px; font-weight: bold; border: none; }
+QLabel[class="section_progress"] { color: #F97316; font-weight: bold; border: none; }
+
+/* --- Списки --- */
+QListWidget { background: transparent; border: none; color: #E0E0E0; }
+QListWidget::item { border-bottom: 1px solid #333333; padding: 5px; min-height: 25px; }
+QListWidget::item:selected { background-color: #4A2E1B; color: #FFFFFF; border: none; outline: none; }
+QListWidget#section_task_list { background: transparent; border: none; }
+
+/* --- Кнопки --- */
+QPushButton { background-color: #F97316; color: white; border-radius: 4px; padding: 6px 12px; border: none; font-weight: bold; }
+QPushButton:hover { background-color: #EA580C; }
+QPushButton:pressed { background-color: #C2410C; }
+
+/* Кнопка "+ задача" */
+QPushButton#btn_add { 
+    background-color: #2C2C2C; 
+    color: #F97316; 
+    border: 1px solid #F97316; 
+    border-radius: 4px; 
+    padding: 4px; 
+    font-weight: bold;
+}
+QPushButton#btn_add:hover { 
+    background-color: #F97316; 
+    color: white; 
+}
+
+/* --- Кнопка "Отметить выполненной" (Темная тема) --- */
+QPushButton#btn_done {
+    background-color: transparent;
+    color: #10B981;
+    border: 1px solid #10B981;
+    border-radius: 4px;
+    padding: 5px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+QPushButton#btn_done:hover {
+    background-color: #DC3545;
+    color: white;
+    border-color: #DC3545;
+}
+QPushButton#btn_done:pressed {
+    background-color: #B02A37;
+}
+
+/* --- Прогресс-бар --- */
+QProgressBar { border: none; background: #333333; border-radius: 2px; }
+QProgressBar::chunk { background: #F97316; border-radius: 2px; }
+
+/* --- Поля ввода и выпадающие списки --- */
+QComboBox, QLineEdit, QTextEdit, QDateTimeEdit { 
+    background-color: #2C2C2C; color: #E0E0E0; border: 1px solid #444444; border-radius: 4px; padding: 4px; 
+}
+
+/* --- Статистика (убираем белый фон) --- */
+QFrame#chart_frame, QFrame#summary_frame {
+    background-color: transparent;
+}
+
+/* --- Полосы прокрутки --- */
+QScrollBar:vertical { background: #121212; width: 12px; }
+QScrollBar::handle:vertical { background: #444444; border-radius: 6px; margin: 2px; }
+QScrollBar::handle:vertical:hover { background: #F97316; }
+
+QFrame#summary_frame { background-color: #1E1E1E; border: 1px solid #333333; border-radius: 6px; }
+QLabel[class="summary_label"] { color: #E0E0E0; font-size: 14px; font-weight: bold; border: none; }
+QTextEdit#compare_text { background: #1E1E1E; color: #E0E0E0; border: 1px solid #333333; }
+
+/* --- Архив (Темная тема) --- */
+QWidget#archive_item {
+    background-color: #1E1E1E;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    margin-bottom: 5px;
+}
+
+QLabel[class="task_attachment"] { color: #60A5FA; font-size: 11px; text-decoration: underline; border: none; margin-top: 2px; }
+QLabel[class="task_attachment"]:hover { color: #93C5FD; }
+
+/* --- Список вложений в диалоге (Темная тема) --- */
+QListWidget#attachments_list {
+    background-color: #2C2C2C;
+    color: #E0E0E0;
+    border: 1px solid #444444;
+    border-radius: 4px;
+}
+QListWidget#attachments_list::item:selected {
+    background-color: #4A2E1B;
+    color: #FFFFFF;
+}
+
+/* --- Календарь (Темная тема) --- */
+QCalendarWidget QWidget { background-color: #1E1E1E; color: #E0E0E0; }
+QCalendarWidget QToolButton { background-color: #2C2C2C; color: #E0E0E0; border: none; }
+QCalendarWidget QToolButton:hover { background-color: #F97316; color: white; }
+QCalendarWidget QAbstractItemView:enabled { background-color: #1E1E1E; color: #E0E0E0; selection-background-color: #F97316; selection-color: white; }
+QCalendarWidget QAbstractItemView:disabled { color: #555555; }
+QCalendarWidget QMenu { background-color: #1E1E1E; }
+
+/* --- Кнопка "Восстановить" в архиве (Темная тема) --- */
+QPushButton#archive_btn {
+    background-color: #2C2C2C;
+    color: #FFFFFF;
+    border: 1px solid #444444;
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-weight: bold;
+}
+QPushButton#archive_btn:hover {
+    background-color: #444444;
+    border-color: #F97316;
+}
+QPushButton#archive_btn:pressed {
+    background-color: #1A1A1A;
+}
+
+QLabel#task_description {
+    background-color: #2C2C2C;
+    color: #E0E0E0;
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #444444;
+}
+
+QComboBox { 
+    background-color: #2C2C2C;
+    color: #E0E0E0;
+    border: 1px solid #444444;
+    border-radius: 4px; 
+    padding: 4px; 
+}
+QComboBox QAbstractItemView { 
+    background-color: #2C2C2C; 
+    color: #E0E0E0; 
+    selection-background-color: #4A2E1B; 
+}
+
+QComboBox#stats_combo {
+    min-width: 200px;
+}
+QComboBox#stats_combo QAbstractItemView { 
+    min-width: 200px;
+    font-size: 14px;
+}
+
+QPushButton#btn_select_all {
+    background-color: #3B82F6;
+    color: white;
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-weight: bold;
+    border: none;
+    margin-right: 10px;
+}
+QPushButton#btn_select_all:hover {
+    background-color: #60A5FA;
+}
+QPushButton#btn_select_all:pressed {
+    background-color: #2563EB;
+}
+
+
+/* --- Пустой архив (Темная тема) --- */
+QLabel#empty_archive_label {
+    font-size: 20px;
+    font-weight: bold;
+    color: #6C757D;
+    border: none;
+}
+
+/* --- Сплиттер (разделитель) --- */
+QSplitter::handle {
+    background-color: #2C2C2C;   /* Тёмно-серый, как фон */
+    border: none;
+}
+QSplitter::handle:horizontal {
+    width: 4px;
+}
+QSplitter::handle:vertical {
+    height: 6px;                 /* Толщина разделителя */
+}
+QSplitter::handle:hover {
+    background-color: #F97316;   /* Оранжевый при наведении — видно, что можно тянуть */
+}
+QSplitter::handle:pressed {
+    background-color: #EA580C;
+}
+
+
+QLabel#empty_column_label {
+    color: #6C757D;
+    font-style: italic;
+    padding: 20px;
+}
+
+
+
+/* --- Колонки Канбана (Темная тема) --- */
+KanbanColumnWidget {
+    background-color: #1E1E1E;
+    border: 1px solid #3A3A3A;
+    border-radius: 8px;
+    margin: 4px;
+}
+
+QFrame#kanban_header {
+    background-color: #2C2C2C;
+    border-radius: 6px;
+}
+
+QLabel#kanban_title {
+    color: #F97316;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    background: transparent;
+}
+
+QLabel#empty_column_label {
+    color: #6C757D;
+    font-style: italic;
+    font-size: 12px;
+    padding: 20px;
+    border: none;
+}
+
+
+QComboBox#chart_combo {
+    min-width: 140px;
+}
+QComboBox#chart_combo QAbstractItemView {
+    min-width: 140px;
+    font-size: 14px;
+}
+
+
+/* Цветная полоска раздела на карточке задачи */
+TaskCard:hover {
+    border-left-width: 5px;
+}
+
+
+/* --- Радиокнопки (тёмная тема) --- */
+QRadioButton {
+    color: #E0E0E0;
+    font-size: 13px;
+    spacing: 8px;
+    padding: 4px 0;
+}
+QRadioButton::indicator {
+    width: 16px;
+    height: 16px;
+    border-radius: 8px;
+    border: 2px solid #444444;
+    background: #2C2C2C;
+}
+QRadioButton::indicator:checked {
+    border: 2px solid #F97316;
+    background: #F97316;
+}
+QRadioButton:hover {
+    color: #FFFFFF;
+}
+
+/* --- Кнопка подтверждения удаления --- */
+QPushButton#btn_delete_confirm {
+    background-color: #DC3545;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-weight: bold;
+}
+QPushButton#btn_delete_confirm:hover {
+    background-color: #B02A37;
+}
+QPushButton#btn_delete_confirm:pressed {
+    background-color: #8C1D28;
+}
+
