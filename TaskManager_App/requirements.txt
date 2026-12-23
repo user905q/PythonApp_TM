@@ -5,3 +5,4 @@ matplotlib>=3.7.5
 pyinstaller>=5.13.2
 pytest>=7.4.4
 psutil>=5.9.8
+plyer>=2.1.0
