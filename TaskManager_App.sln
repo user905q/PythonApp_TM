@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.10.12224.181 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "TaskManager_App", "TaskManager_App\TaskManager_App.pyproj", "{B2DC9B12-D59A-4FAE-B43B-6FD9F5249D76}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B2DC9B12-D59A-4FAE-B43B-6FD9F5249D76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2DC9B12-D59A-4FAE-B43B-6FD9F5249D76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7E260C40-FF28-442D-A8FD-CBEB155334AB}
+	EndGlobalSection
+EndGlobal
