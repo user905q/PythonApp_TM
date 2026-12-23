@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+tasks.db
+tasks.db-wal
+tasks.db-shm
+storage/
+backups/
+error.log
+app.lock
+.vs/
+*.user
