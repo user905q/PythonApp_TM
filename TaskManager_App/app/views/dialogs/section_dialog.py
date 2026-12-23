@@ -25,7 +25,7 @@ class SectionDialog(ThemedDialog):
         color_layout.addWidget(QLabel("Цвет раздела:"))
         self.color_btn = QPushButton()
         self.color_btn.setFixedSize(50, 25)
-        self.color_btn.clicked.connect(self.choose_color)сдуф
+        self.color_btn.clicked.connect(self.choose_color)
         color_layout.addWidget(self.color_btn)
         color_layout.addStretch()
         layout.addLayout(color_layout)
