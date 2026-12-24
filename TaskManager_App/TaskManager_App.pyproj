@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>b2dc9b12-d59a-4fae-b43b-6fd9f5249d76</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>TaskManager_App.py</StartupFile>
+    <StartupFile>main.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -21,7 +21,87 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="TaskManager_App.py" />
+    <Compile Include="app\config.py" />
+    <Compile Include="app\db\connection.py" />
+    <Compile Include="app\db\migrations.py" />
+    <Compile Include="app\db\__init__.py" />
+    <Compile Include="app\logging_setup.py" />
+    <Compile Include="app\models\archive_repo.py" />
+    <Compile Include="app\models\attachment_repo.py" />
+    <Compile Include="app\models\column_repo.py" />
+    <Compile Include="app\models\notification_repo.py" />
+    <Compile Include="app\models\section_repo.py" />
+    <Compile Include="app\models\settings_repo.py" />
+    <Compile Include="app\models\stats_repo.py" />
+    <Compile Include="app\models\tag_repo.py" />
+    <Compile Include="app\models\task_repo.py" />
+    <Compile Include="app\models\timelog_repo.py" />
+    <Compile Include="app\models\__init__.py" />
+    <Compile Include="app\tests\conftest.py" />
+    <Compile Include="app\tests\test_edge.py" />
+    <Compile Include="app\tests\test_model.py" />
+    <Compile Include="app\tests\test_viewmodel.py" />
+    <Compile Include="app\tests\__init__.py" />
+    <Compile Include="app\utils\window_theme.py" />
+    <Compile Include="app\viewmodels\archive_vm.py" />
+    <Compile Include="app\viewmodels\base.py" />
+    <Compile Include="app\viewmodels\board_vm.py" />
+    <Compile Include="app\viewmodels\feed_vm.py" />
+    <Compile Include="app\viewmodels\notification_vm.py" />
+    <Compile Include="app\viewmodels\section_vm.py" />
+    <Compile Include="app\viewmodels\stats_vm.py" />
+    <Compile Include="app\viewmodels\task_vm.py" />
+    <Compile Include="app\viewmodels\__init__.py" />
+    <Compile Include="app\views\archive_tab.py" />
+    <Compile Include="app\views\board_tab.py" />
+    <Compile Include="app\views\dialogs\about_dialog.py" />
+    <Compile Include="app\views\dialogs\base_dialog.py" />
+    <Compile Include="app\views\dialogs\color_dialog.py" />
+    <Compile Include="app\views\dialogs\columns_dialog.py" />
+    <Compile Include="app\views\dialogs\confirm_dialog.py" />
+    <Compile Include="app\views\dialogs\delete_section_dialog.py" />
+    <Compile Include="app\views\dialogs\info_dialog.py" />
+    <Compile Include="app\views\dialogs\input_dialog.py" />
+    <Compile Include="app\views\dialogs\message_dialog.py" />
+    <Compile Include="app\views\dialogs\section_dialog.py" />
+    <Compile Include="app\views\dialogs\task_dialog.py" />
+    <Compile Include="app\views\dialogs\task_view_dialog.py" />
+    <Compile Include="app\views\dialogs\__init__.py" />
+    <Compile Include="app\views\feed_tab.py" />
+    <Compile Include="app\views\main_window.py" />
+    <Compile Include="app\views\stats_tab.py" />
+    <Compile Include="app\views\widgets\kanban_board_zone.py" />
+    <Compile Include="app\views\widgets\sections_zone.py" />
+    <Compile Include="app\views\widgets\section_card.py" />
+    <Compile Include="app\views\widgets\task_card.py" />
+    <Compile Include="app\views\widgets\__init__.py" />
+    <Compile Include="app\views\__init__.py" />
+    <Compile Include="app\__init__.py" />
+    <Compile Include="main.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include=".gitignore" />
+    <Content Include="app\db\schema.sql" />
+    <Content Include="app\models\entities.py" />
+    <Content Include="app\pytest.ini" />
+    <Content Include="app\resources\styles\dark.qss" />
+    <Content Include="app\resources\styles\light.qss" />
+    <Content Include="app\viewmodels\settings_vm.py" />
+    <Content Include="requirements.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="app\" />
+    <Folder Include="app\db\" />
+    <Folder Include="app\models\" />
+    <Folder Include="app\utils\" />
+    <Folder Include="app\tests\" />
+    <Folder Include="app\resources\" />
+    <Folder Include="app\resources\icons\" />
+    <Folder Include="app\resources\styles\" />
+    <Folder Include="app\views\" />
+    <Folder Include="app\viewmodels\" />
+    <Folder Include="app\views\dialogs\" />
+    <Folder Include="app\views\widgets\" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
   <!-- Uncomment the CoreCompile target to enable the Build command in
